@@ -1,0 +1,47 @@
+.fashion-box {
+  background: #fff;
+  border: 2px solid #FFD814;
+  border-radius: 10px;
+  padding: 20px;
+  width: 300px;
+  font-family: Arial, sans-serif;
+}
+
+.fashion-box h2 {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.image-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* ২টা করে কলাম */
+  gap: 10px;
+}
+
+.item img {
+  width: 100%;
+  border-radius: 8px;
+  transition: transform 0.3s;
+}
+
+.item img:hover {
+  transform: scale(1.05);
+}
+
+.item p {
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.deals-link {
+  display: block;
+  color: #007185;
+  font-size: 14px;
+  margin-top: 10px;
+  text-decoration: none;
+}
+
+.deals-link:hover {
+  text-decoration: underline;
+}
